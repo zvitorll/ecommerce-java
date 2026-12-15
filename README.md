@@ -27,10 +27,10 @@ Atualmente, o projeto encontra-se em fase de prototipação para demonstração 
 
 ## ⚙️ Funcionalidades
 
-- [ ] Cadastro de Produtos.
-- [ ] Edição de Produtos.
-- [ ] Exclusão de Produtos.
-- [ ] Visualização de Produtos.
+- [x] Cadastro de Produtos.
+- [x] Edição de Produtos.
+- [x] Exclusão de Produtos.
+- [x] Visualização de Produtos.
 - [ ] Banco de Dados.
 
 ---
@@ -45,7 +45,11 @@ Atualmente, o projeto encontra-se em fase de prototipação para demonstração 
    ```bash
    cd ecommerce-java
    ```
-3. Execute o arquivo `Ecommerce.java`.
+3. Acesse a subpasta do projeto:
+   ```bash
+   cd src
+   ```
+4. Execute o arquivo `Ecommerce.java`.
 
 ---
 
@@ -62,7 +66,6 @@ ecommerce-java
 ## 👥 Autores e Colaboradores
 
 * **Gabriel Vitor** - *Desenvolvimento* - https://github.com/zvitorll
-* **Luís Guilherme** - *Desenvolvimento* - https://github.com/AlbuquerqueMelo
 
 ---
 
